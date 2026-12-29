@@ -20,6 +20,10 @@ sub climatic zones of Ghana.
 - GMet's figures show warming of 0.27 °C per decade over 1991-2025 (95% range 0.21 to 0.34).
 - 17 NOAA stations, corrected for missing readings, follow GMet closely in the 18 well-covered years to 2024 (correlation 0.96).
 
+## Interactive map and video
+- [Interactive map](https://fnocansey.github.io/ghana-temperature-climatology/): change at each station since the 1970s, and the normal year month by month (source: `docs/index.html`)
+- [22-second video](docs/ghana_temperature_map.mp4) of the change since the 1970s
+
 ## How to run
 Needs Python 3.13. From the project folder:
 
