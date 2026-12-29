@@ -21,7 +21,7 @@ sub climatic zones of Ghana.
 - 17 NOAA stations, corrected for missing readings, follow GMet closely in the 18 well-covered years to 2024 (correlation 0.96).
 
 ## Interactive map and video
-- [Interactive map](https://fnocansey.github.io/ghana-temperature-climatology/): change at each station since the 1970s, and the normal year month by month (source: `docs/index.html`)
+- [Interactive map](https://fnocansey.github.io/ghana-temperature-climatology/): change at each station since the 1970s, the normal year month by month, and the hottest day at each station (source: `docs/index.html`)
 - [22-second video](docs/ghana_temperature_map.mp4) of the change since the 1970s
 
 ## How to run
@@ -46,7 +46,7 @@ Open the `GhClimateEDA` folder, then run either notebook from top to bottom:
 | File | What it does |
 |---|---|
 | `Ghana Climate Data Analysis.ipynb` | The original 1973-2020 analysis, updated to run on current library versions. The results are unchanged. |
-| `Ghana Temperature Current Status.ipynb` | Corrects for data gaps, checks against GMet, and gives the 2025 status, warming trend, 2026 estimate and the full record from 1973. |
+| `Ghana Temperature Current Status.ipynb` | Corrects for data gaps, checks against GMet, and gives the 2025 status, warming trend, 2026 estimate, the full record from 1973, zonal climatology and the hottest day at each station. |
 | `update_data.py` | Refreshes `noaa_update.csv`, the NOAA station readings after 2020 (a copy downloaded on 28 December 2026 is included). Run it from `GhClimateEDA`, then rerun the current status notebook. |
 
 ## Note on the hottest year
