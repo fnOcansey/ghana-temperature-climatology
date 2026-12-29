@@ -1,0 +1,54 @@
+YEAR,TEMP_C,ERROR,SOURCE
+1973,27.24,0.19,Station estimate
+1974,26.62,0.19,Station estimate
+1975,26.54,0.19,Station estimate
+1976,26.65,0.19,Station estimate
+1977,27.0,0.19,Station estimate
+1978,26.84,0.19,Station estimate
+1979,27.2,0.19,Station estimate
+1980,27.19,0.19,Station estimate
+1981,,,Not enough data
+1982,,,Not enough data
+1983,,,Not enough data
+1984,,,Not enough data
+1985,,,Not enough data
+1986,,,Not enough data
+1987,,,Not enough data
+1988,,,Not enough data
+1989,,,Not enough data
+1990,27.01,0.19,Station estimate
+1991,27.04,,GMet
+1992,26.99,,GMet
+1993,27.16,,GMet
+1994,27.12,,GMet
+1995,27.42,,GMet
+1996,27.25,,GMet
+1997,27.29,,GMet
+1998,27.93,,GMet
+1999,27.24,,GMet
+2000,27.3,,GMet
+2001,27.5,,GMet
+2002,27.48,,GMet
+2003,27.6,,GMet
+2004,27.49,,GMet
+2005,27.59,,GMet
+2006,27.67,,GMet
+2007,27.48,,GMet
+2008,27.44,,GMet
+2009,27.6,,GMet
+2010,27.95,,GMet
+2011,27.51,,GMet
+2012,27.28,,GMet
+2013,27.51,,GMet
+2014,27.5,,GMet
+2015,27.76,,GMet
+2016,28.1,,GMet
+2017,27.89,,GMet
+2018,27.86,,GMet
+2019,28.03,,GMet
+2020,27.92,,GMet
+2021,27.96,,GMet
+2022,27.56,,GMet
+2023,28.02,,GMet
+2024,28.47,,GMet
+2025,28.18,,GMet

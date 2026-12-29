@@ -1,85 +1,61 @@
-
-
-
-
 <!DOCTYPE html>
 <html lang="en">
-  
   <head>
-    
-      <meta charset="utf-8">
-      <title>Monthly Mean Temperatures, Ghana</title>
-      
-      
-        
-          
-        
-        
-          
-        <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-2.3.2.min.js" integrity="sha384-XypntL49z55iwGVUW4qsEu83zKL3XEcz0MjuGOQ9SlaaQ68X/g+k1FcioZi7oQAc" crossorigin="anonymous"></script>
-        <script type="text/javascript">
-            Bokeh.set_log_level("info");
-        </script>
-        
-      
-      
-    
+    <meta charset="utf-8">
+    <title>Monthly Mean Temperatures, Ghana</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.10.2.min.js"></script>
+<script>
+Bokeh.set_log_level("info");
+</script>
   </head>
-  
-  
   <body>
-    
-      
-        
-          
-          
-            
-              <div class="bk-root" id="1da8be1a-f61f-4c39-946b-6fafea7769b0" data-root-id="1142"></div>
-            
-          
-        
-      
-      
-        <script type="application/json" id="1547">
-          {"c95860ec-c637-4fad-8ac0-88d799502337":{"defs":[],"roots":{"references":[{"attributes":{"below":[{"id":"1153"}],"center":[{"id":"1156"},{"id":"1160"},{"id":"1192"}],"height":400,"left":[{"id":"1157"}],"output_backend":"webgl","renderers":[{"id":"1181"},{"id":"1198"}],"sizing_mode":"fixed","title":{"id":"1143"},"toolbar":{"id":"1168"},"x_range":{"id":"1145"},"x_scale":{"id":"1149"},"y_range":{"id":"1147"},"y_scale":{"id":"1151"}},"id":"1142","subtype":"Figure","type":"Plot"},{"attributes":{"line_color":"tomato","line_width":3,"x":{"field":"__x__values"},"y":{"field":"TEMP_C"}},"id":"1179","type":"Line"},{"attributes":{"fill_alpha":{"value":0.1},"fill_color":{"value":"tomato"},"line_alpha":{"value":0.1},"line_color":{"value":"tomato"},"size":{"value":8},"x":{"field":"__x__values"},"y":{"field":"TEMP_C"}},"id":"1197","type":"Scatter"},{"attributes":{},"id":"1187","type":"AllLabels"},{"attributes":{"axis_label":"Temperature \u00b0C","formatter":{"id":"1185"},"major_label_policy":{"id":"1184"},"ticker":{"id":"1158"}},"id":"1157","type":"LinearAxis"},{"attributes":{"line_alpha":0.1,"line_color":"tomato","line_width":3,"x":{"field":"__x__values"},"y":{"field":"TEMP_C"}},"id":"1180","type":"Line"},{"attributes":{"source":{"id":"1194"}},"id":"1199","type":"CDSView"},{"attributes":{},"id":"1145","type":"DataRange1d"},{"attributes":{},"id":"1165","type":"ResetTool"},{"attributes":{"data_source":{"id":"1177"},"glyph":{"id":"1179"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"1180"},"view":{"id":"1182"}},"id":"1181","type":"GlyphRenderer"},{"attributes":{"data_source":{"id":"1194"},"glyph":{"id":"1196"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"1197"},"view":{"id":"1199"}},"id":"1198","type":"GlyphRenderer"},{"attributes":{},"id":"1149","type":"LinearScale"},{"attributes":{"active_multi":null,"active_scroll":{"id":"1162"},"tools":[{"id":"1161"},{"id":"1162"},{"id":"1163"},{"id":"1164"},{"id":"1165"},{"id":"1166"},{"id":"1211"}]},"id":"1168","type":"Toolbar"},{"attributes":{"data":{"MONTH":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"TEMP_C":{"__ndarray__":"hetRuB7FO0D2KFyPwvU8QFK4HoXrET1AcT0K16PwPEDNzMzMzAw8QEjhehSuhzpAH4XrUbieOUAUrkfhelQ5QFK4HoXr0TlAPQrXo3C9OkB7FK5H4bo7QPYoXI/CdTtA","dtype":"float64","order":"little","shape":[12]},"__x__values":[0,1,2,3,4,5,6,7,8,9,10,11],"__x__values_original":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]},"selected":{"id":"1190"},"selection_policy":{"id":"1191"}},"id":"1177","type":"ColumnDataSource"},{"attributes":{"overlay":{"id":"1167"}},"id":"1163","type":"BoxZoomTool"},{"attributes":{"axis_label":"Month","formatter":{"id":"1175"},"major_label_policy":{"id":"1187"},"ticker":{"id":"1213"}},"id":"1153","type":"LinearAxis"},{"attributes":{"axis":{"id":"1153"},"grid_line_color":null,"ticker":null},"id":"1156","type":"Grid"},{"attributes":{"source":{"id":"1177"}},"id":"1182","type":"CDSView"},{"attributes":{},"id":"1210","type":"UnionRenderers"},{"attributes":{},"id":"1185","type":"BasicTickFormatter"},{"attributes":{"text":"Mean Monthly Temperatures, Ghana"},"id":"1143","type":"Title"},{"attributes":{"bottom_units":"screen","fill_alpha":0.5,"fill_color":"lightgrey","left_units":"screen","level":"overlay","line_alpha":1.0,"line_color":"black","line_dash":[4,4],"line_width":2,"right_units":"screen","syncable":false,"top_units":"screen"},"id":"1167","type":"BoxAnnotation"},{"attributes":{},"id":"1191","type":"UnionRenderers"},{"attributes":{},"id":"1184","type":"AllLabels"},{"attributes":{},"id":"1209","type":"Selection"},{"attributes":{"click_policy":"hide","items":[{"id":"1193"}],"visible":false},"id":"1192","type":"Legend"},{"attributes":{"end":33,"start":21},"id":"1147","type":"Range1d"},{"attributes":{"code":"\n                                var labels = {0: 'Jan', 1: 'Feb', 2: 'Mar', 3: 'Apr', 4: 'May', 5: 'Jun', 6: 'Jul', 7: 'Aug', 8: 'Sep', 9: 'Oct', 10: 'Nov', 11: 'Dec'};\n                                return labels[tick];\n                                "},"id":"1175","type":"FuncTickFormatter"},{"attributes":{},"id":"1151","type":"LinearScale"},{"attributes":{"axis":{"id":"1157"},"dimension":1,"ticker":null},"id":"1160","type":"Grid"},{"attributes":{},"id":"1162","type":"WheelZoomTool"},{"attributes":{},"id":"1161","type":"PanTool"},{"attributes":{},"id":"1166","type":"HelpTool"},{"attributes":{},"id":"1164","type":"SaveTool"},{"attributes":{"data":{"MONTH":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"TEMP_C":{"__ndarray__":"hetRuB7FO0D2KFyPwvU8QFK4HoXrET1AcT0K16PwPEDNzMzMzAw8QEjhehSuhzpAH4XrUbieOUAUrkfhelQ5QFK4HoXr0TlAPQrXo3C9OkB7FK5H4bo7QPYoXI/CdTtA","dtype":"float64","order":"little","shape":[12]},"__x__values":[0,1,2,3,4,5,6,7,8,9,10,11],"__x__values_original":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]},"selected":{"id":"1209"},"selection_policy":{"id":"1210"}},"id":"1194","type":"ColumnDataSource"},{"attributes":{"callback":null,"mode":"vline","renderers":[{"id":"1181"}],"tooltips":"&lt;h5&gt; @{MONTH} &lt;/h5&gt;\n                             &lt;h5&gt; @{TEMP_C} \u00b0C &lt;/h5&gt;"},"id":"1211","type":"HoverTool"},{"attributes":{"fill_color":{"value":"tomato"},"line_color":{"value":"tomato"},"size":{"value":8},"x":{"field":"__x__values"},"y":{"field":"TEMP_C"}},"id":"1196","type":"Scatter"},{"attributes":{"label":{"value":" TEMP_C"},"renderers":[{"id":"1181"},{"id":"1198"}]},"id":"1193","type":"LegendItem"},{"attributes":{"ticks":[0,1,2,3,4,5,6,7,8,9,10,11]},"id":"1213","type":"FixedTicker"},{"attributes":{},"id":"1190","type":"Selection"},{"attributes":{},"id":"1158","type":"BasicTicker"}],"root_ids":["1142"]},"title":"Bokeh Application","version":"2.3.2"}}
-        </script>
-        <script type="text/javascript">
-          (function() {
-            var fn = function() {
-              Bokeh.safely(function() {
-                (function(root) {
-                  function embed_document(root) {
-                    
-                  var docs_json = document.getElementById('1547').textContent;
-                  var render_items = [{"docid":"c95860ec-c637-4fad-8ac0-88d799502337","root_ids":["1142"],"roots":{"1142":"1da8be1a-f61f-4c39-946b-6fafea7769b0"}}];
-                  root.Bokeh.embed.embed_items(docs_json, render_items);
-                
-                  }
+    <div id="bfe92193-644e-402d-b1a1-fce6a62def8b" data-root-id="p1080" style="display: contents;"></div>
+  
+    <script type="application/json" id="d04b663f-352c-441b-8517-77401a59dedc">
+      {"dc424b47-4d8c-42fd-9edc-8d52f278f182":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p1143","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p1144"}}},"roots":[{"type":"object","name":"Figure","id":"p1080","attributes":{"width":800,"height":450,"x_range":{"type":"object","name":"FactorRange","id":"p1090","attributes":{"factors":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}},"y_range":{"type":"object","name":"Range1d","id":"p1091","attributes":{"start":21,"end":33}},"x_scale":{"type":"object","name":"CategoricalScale","id":"p1092"},"y_scale":{"type":"object","name":"LinearScale","id":"p1093"},"title":{"type":"object","name":"Title","id":"p1083","attributes":{"text":"Mean Monthly Temperatures, Ghana"}},"renderers":[{"type":"object","name":"GlyphRenderer","id":"p1114","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p1108","attributes":{"selected":{"type":"object","name":"Selection","id":"p1109","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1110"},"data":{"type":"map","entries":[["index",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBBwEAMAgAIHTu9+8rQCAxUJhY2Di4ePhoUQtStjAAAAA="},"shape":[12],"dtype":"int32","order":"little"}],["MONTH",{"type":"ndarray","array":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"shape":[12],"dtype":"object","order":"little"}],["ELEVATION",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/3tYJbLOfWO8w5ICW67rzQkQOjrB4friAlsu9wSHNBDoS3CI6T/0VaMEKt6e6HD4q0ZM/6EEB2MQYE50qBZZ5/7wVpwDAwh8gKrfk+AAAD2rp5VgAAAA"},"shape":[12],"dtype":"float64","order":"little"}],["LATITUDE",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/1tSYMt1fbGkwzeNmP5DXxE01/XFBbZcUg4MYICgW18H7pBrlXKQBzOk4OoKQcYUSDoYgwFCHgBejhJfYAAAAA=="},"shape":[12],"dtype":"float64","order":"little"}],["LONGITUDE",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/zM2BoHX+w9/1YjpP/R2f+vrwB1yra/3P6wSWef+8NV+sLTxa7g4SLRK5N3+s2dA4M1+ebCGt/uvLy6w5br+Gs6HmQcAWhhL4mAAAAA="},"shape":[12],"dtype":"float64","order":"little"}],["TEMP_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2t9HbhD7qi1wzeNmP5DX20cgnbItb4WtHUotOW6vviDjcPZM2fOnOGxcfB4WCWyrt3KQb71deCOeZYOIuvcH1aFWELUX7R0ACkv2GvlUA2S2AU1r9TaAQAKfHcBYAAAAA=="},"shape":[12],"dtype":"float64","order":"little"}],["TMAX_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/yu05bq+eIKDw6yZM2fOtHR0OPxVI6ZfydEhDQSeOThcX1xgy2XuAOGn2Tn0H/qqEcNv67BDrvV14A4bh3XuD6tE1tk6iIAZ9g6FIPMCHBzkQdJxDg4A0ays32AAAAA="},"shape":[12],"dtype":"float64","order":"little"}],["TMIN_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/0tLS0tLW2bm0H/oq0YMv4XD2TNnzpzxsXCIAQtYOKxzf1gl8s7cAaQsTc3cgev64gLbLjOH1teBO+RczRxEQAqmmDmAhLmumznMmjlz5sybZg6FtlzXFxuYOQAA71sS2mAAAAA="},"shape":[12],"dtype":"float64","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1115","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1116"}}},"glyph":{"type":"object","name":"Line","id":"p1111","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"line_color":"tomato","line_width":3}},"nonselection_glyph":{"type":"object","name":"Line","id":"p1112","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"line_color":"tomato","line_alpha":0.1,"line_width":3}},"muted_glyph":{"type":"object","name":"Line","id":"p1113","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"line_color":"tomato","line_alpha":0.2,"line_width":3}}}},{"type":"object","name":"GlyphRenderer","id":"p1123","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p1117","attributes":{"selected":{"type":"object","name":"Selection","id":"p1118","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1119"},"data":{"type":"map","entries":[["index",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBBwEAMAgAIHTu9+8rQCAxUJhY2Di4ePhoUQtStjAAAAA="},"shape":[12],"dtype":"int32","order":"little"}],["MONTH",{"type":"ndarray","array":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"shape":[12],"dtype":"object","order":"little"}],["ELEVATION",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/3tYJbLOfWO8w5ICW67rzQkQOjrB4friAlsu9wSHNBDoS3CI6T/0VaMEKt6e6HD4q0ZM/6EEB2MQYE50qBZZ5/7wVpwDAwh8gKrfk+AAAD2rp5VgAAAA"},"shape":[12],"dtype":"float64","order":"little"}],["LATITUDE",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/1tSYMt1fbGkwzeNmP5DXxE01/XFBbZcUg4MYICgW18H7pBrlXKQBzOk4OoKQcYUSDoYgwFCHgBejhJfYAAAAA=="},"shape":[12],"dtype":"float64","order":"little"}],["LONGITUDE",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/zM2BoHX+w9/1YjpP/R2f+vrwB1yra/3P6wSWef+8NV+sLTxa7g4SLRK5N3+s2dA4M1+ebCGt/uvLy6w5br+Gs6HmQcAWhhL4mAAAAA="},"shape":[12],"dtype":"float64","order":"little"}],["TEMP_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2t9HbhD7qi1wzeNmP5DX20cgnbItb4WtHUotOW6vviDjcPZM2fOnOGxcfB4WCWyrt3KQb71deCOeZYOIuvcH1aFWELUX7R0ACkv2GvlUA2S2AU1r9TaAQAKfHcBYAAAAA=="},"shape":[12],"dtype":"float64","order":"little"}],["TMAX_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/yu05bq+eIKDw6yZM2fOtHR0OPxVI6ZfydEhDQSeOThcX1xgy2XuAOGn2Tn0H/qqEcNv67BDrvV14A4bh3XuD6tE1tk6iIAZ9g6FIPMCHBzkQdJxDg4A0ays32AAAAA="},"shape":[12],"dtype":"float64","order":"little"}],["TMIN_C",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/0tLS0tLW2bm0H/oq0YMv4XD2TNnzpzxsXCIAQtYOKxzf1gl8s7cAaQsTc3cgev64gLbLjOH1teBO+RczRxEQAqmmDmAhLmumznMmjlz5sybZg6FtlzXFxuYOQAA71sS2mAAAAA="},"shape":[12],"dtype":"float64","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1124","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1125"}}},"glyph":{"type":"object","name":"Scatter","id":"p1120","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"size":{"type":"value","value":8},"line_color":{"type":"value","value":"tomato"},"fill_color":{"type":"value","value":"tomato"},"hatch_color":{"type":"value","value":"tomato"}}},"nonselection_glyph":{"type":"object","name":"Scatter","id":"p1121","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"size":{"type":"value","value":8},"line_color":{"type":"value","value":"tomato"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"tomato"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"tomato"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"Scatter","id":"p1122","attributes":{"x":{"type":"field","field":"MONTH"},"y":{"type":"field","field":"TEMP_C"},"size":{"type":"value","value":8},"line_color":{"type":"value","value":"tomato"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"tomato"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"tomato"},"hatch_alpha":{"type":"value","value":0.2}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1089","attributes":{"tools":[{"type":"object","name":"PanTool","id":"p1104"},{"type":"object","name":"WheelZoomTool","id":"p1105","attributes":{"renderers":"auto"}},{"type":"object","name":"ResetTool","id":"p1106"},{"type":"object","name":"SaveTool","id":"p1107"},{"type":"object","name":"HoverTool","id":"p1126","attributes":{"renderers":[{"id":"p1123"}],"tooltips":[["Month","@MONTH"],["Mean","@TEMP_C{0.00} \u00b0C"]],"sort_by":null}}]}},"left":[{"type":"object","name":"LinearAxis","id":"p1099","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1100","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p1101"},"axis_label":"Temperature \u00b0C","major_label_policy":{"type":"object","name":"AllLabels","id":"p1102"}}}],"below":[{"type":"object","name":"CategoricalAxis","id":"p1094","attributes":{"ticker":{"type":"object","name":"CategoricalTicker","id":"p1095"},"formatter":{"type":"object","name":"CategoricalTickFormatter","id":"p1096"},"axis_label":"Month","major_label_policy":{"type":"object","name":"AllLabels","id":"p1097"}}}],"center":[{"type":"object","name":"Grid","id":"p1098","attributes":{"axis":{"id":"p1094"},"grid_line_color":null}},{"type":"object","name":"Grid","id":"p1103","attributes":{"dimension":1,"axis":{"id":"p1099"}}}]}}]}}
+    </script>
+    <script>
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('d04b663f-352c-441b-8517-77401a59dedc').textContent;
+              const render_items = [{"docid":"dc424b47-4d8c-42fd-9edc-8d52f278f182","roots":{"p1080":"bfe92193-644e-402d-b1a1-fce6a62def8b"},"root_ids":["p1080"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
                   if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
                     embed_document(root);
                   } else {
-                    var attempts = 0;
-                    var timer = setInterval(function(root) {
-                      if (root.Bokeh !== undefined) {
-                        clearInterval(timer);
-                        embed_document(root);
-                      } else {
-                        attempts++;
-                        if (attempts > 100) {
-                          clearInterval(timer);
-                          console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
-                        }
-                      }
-                    }, 10, root)
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
                   }
-                })(window);
-              });
-            };
-            if (document.readyState != "loading") fn();
-            else document.addEventListener("DOMContentLoaded", fn);
-          })();
-        </script>
-    
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
   </body>
-  
 </html>
